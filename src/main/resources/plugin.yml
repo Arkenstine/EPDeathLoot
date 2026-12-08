@@ -1,0 +1,14 @@
+name: EPDeathLoot
+version: 1.1.0
+main: com.empirespierce.deathloot.DeathLootPlugin
+api-version: '26.3'
+description: Empires Pierce death rules. PvP deaths let the killer take one item; other deaths drop everything except armor and offhand.
+authors: [unrealethan]
+commands:
+  loot:
+    description: Reopen the loot menu for a player you killed.
+    usage: /loot
+permissions:
+  epdeathloot.admin:
+    description: Allows /loot reload, /loot owed and /loot recover
+    default: op

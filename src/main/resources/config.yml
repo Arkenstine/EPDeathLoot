@@ -1,0 +1,23 @@
+# EPDeathLoot
+#
+# PvP death:     the victim keeps everything (armor, offhand, inventory).
+#                The killer gets a menu and takes ONE item from the victim's
+#                inventory. A shulker counts as one item; a stack counts as one item.
+#                Armor can never be taken.
+# Other deaths:  everything drops except armor and the offhand item.
+
+# Seconds the killer has to choose an item. If time runs out, the victim keeps everything.
+pick-time-seconds: 30
+
+# How long after being hit by a player a death still counts as a PvP death.
+# Covers "fell from a high place while trying to escape X", lava, void, fire,
+# drowning, etc. Vanilla's own kill credit only lasts 5 seconds, and its
+# "trying to escape" messages can appear up to 15 seconds after the last hit.
+combat-window-seconds: 15
+
+# Open the loot menu for the killer as soon as they get the kill.
+# If false, the killer gets a clickable chat message and uses /loot instead.
+auto-open-menu: true
+
+# Can the killer take the victim's offhand item? (Armor can never be taken.)
+offhand-pickable: false
